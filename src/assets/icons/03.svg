@@ -1,0 +1,14 @@
+<svg width="122" height="122" viewBox="0 0 122 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.9" y="0.9" width="120.2" height="120.2" rx="5.1" fill="white" fill-opacity="0.1"/>
+<rect x="0.9" y="0.9" width="120.2" height="120.2" rx="5.1" stroke="url(#paint0_radial_3_416)" stroke-width="0.2"/>
+<rect x="11.25" y="11.25" width="99.5" height="99.5" rx="4.75" fill="white" fill-opacity="0.1"/>
+<rect x="11.25" y="11.25" width="99.5" height="99.5" rx="4.75" stroke="#7A7A7A" stroke-width="0.5"/>
+<path d="M61 78.5V93.5M61 78.5C67.6304 78.5 73.9893 75.8661 78.6777 71.1777C83.3661 66.4893 86 60.1304 86 53.5M61 78.5C54.3696 78.5 48.0107 75.8661 43.3223 71.1777C38.6339 66.4893 36 60.1304 36 53.5M36 93.5H86M86 53.5C86 46.8696 83.3661 40.5107 78.6777 35.8223C73.9893 31.1339 67.6304 28.5 61 28.5C54.3696 28.5 48.0107 31.1339 43.3223 35.8223C38.6339 40.5107 36 46.8696 36 53.5M86 53.5H36" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61 78.5C76 61.4 76 44.7 61 28.5C46.3 44.1 46 60.7 61 78.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<radialGradient id="paint0_radial_3_416" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7.55462 108) rotate(-36.8262) scale(154.324 152.682)">
+<stop offset="0.175" stop-color="#AEAEAE"/>
+<stop offset="1" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
